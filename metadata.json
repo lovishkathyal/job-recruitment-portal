@@ -1,0 +1,6 @@
+{
+  "name": "Job Recommendation System",
+  "description": "An AI-powered full-stack Job Recommendation System with semantic matching, mock interview prep, and dual database support for local file storage and MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

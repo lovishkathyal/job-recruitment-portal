@@ -1,0 +1,136 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "candidate@example.com",
+      "password": "password123",
+      "name": "Alex Johnson",
+      "role": "seeker"
+    },
+    {
+      "id": 2,
+      "email": "employer@example.com",
+      "password": "password123",
+      "name": "Sarah Smith",
+      "role": "employer",
+      "companyName": "TechCorp",
+      "companyDesc": "Building the future of developer tools and smart productivity platforms."
+    },
+    {
+      "id": 3,
+      "email": "ezhilanand@gmail.com",
+      "password": "lovish",
+      "name": "ezhil",
+      "role": "seeker",
+      "companyName": "",
+      "companyDesc": ""
+    }
+  ],
+  "profiles": [
+    {
+      "userId": 1,
+      "title": "Software Engineer",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "SQL"
+      ],
+      "experience": "Mid",
+      "location": "Remote",
+      "resumeText": "Full-stack developer with 3 years of experience specializing in React frontend development and Node.js APIs. Built scalable interfaces, designed relational schemas, and integrated third-party payment gateways.",
+      "preferredType": "Remote"
+    },
+    {
+      "userId": 3,
+      "title": "Software Developer",
+      "location": "Remote",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL"
+      ],
+      "experience": "Mid",
+      "preferredType": "Remote",
+      "resumeText": "Enthusiastic software developer with 3 years of hands-on experience building reactive web interfaces with modern frontend frameworks and designing robust REST APIs."
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend React Developer",
+      "company": "TechCorp",
+      "description": "We are looking for a skilled React Developer to join our core product team. You will be building responsive user interfaces, optimizing application performance, and collaborating closely with product designers. Experience with Tailwind CSS and state management is required.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "experience": "Mid",
+      "salary": "$90,000 - $110,000",
+      "location": "Remote",
+      "type": "Remote",
+      "employerId": 2,
+      "createdAt": "2026-07-14T11:16:16.193Z"
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Node.js Engineer",
+      "company": "TechCorp",
+      "description": "Join us to build scalable backends, design reliable APIs, and maintain our database schemas. You will work on microservices and ensure our system runs smoothly under high load. Knowledge of SQL databases, Express, and cloud deployments is essential.",
+      "skills": [
+        "Node.js",
+        "Express",
+        "SQL",
+        "TypeScript"
+      ],
+      "experience": "Mid",
+      "salary": "$100,000 - $130,000",
+      "location": "San Francisco, CA",
+      "type": "Full-time",
+      "employerId": 2,
+      "createdAt": "2026-07-14T11:16:16.193Z"
+    },
+    {
+      "id": 3,
+      "title": "Lead Product Designer",
+      "company": "DesignFlow",
+      "description": "Lead a small team of product designers to redefine visual and user experiences across our SaaS products. Must be comfortable creating high-fidelity wireframes, mapping user journeys, and styling with modern responsive patterns.",
+      "skills": [
+        "Figma",
+        "UI/UX",
+        "CSS",
+        "Product Design"
+      ],
+      "experience": "Lead",
+      "salary": "$130,000 - $160,000",
+      "location": "Hybrid / New York",
+      "type": "Full-time",
+      "employerId": 2,
+      "createdAt": "2026-07-14T11:16:16.193Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "jobId": 1,
+      "seekerId": 1,
+      "status": "Applied",
+      "appliedAt": "2026-07-14T11:16:16.193Z",
+      "notes": "Excited about the modern tech stack!"
+    },
+    {
+      "id": 2,
+      "jobId": 2,
+      "seekerId": 3,
+      "status": "Accepted",
+      "appliedAt": "2026-07-14T16:37:32.319Z",
+      "notes": ""
+    }
+  ]
+}
